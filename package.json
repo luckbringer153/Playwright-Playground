@@ -3,9 +3,7 @@
   "version": "1.0.0",
   "description": "Testing space for all things Playwright/JavaScript",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "scripts": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/luckbringer153/Playwright-Playground.git"
@@ -19,6 +17,7 @@
   },
   "homepage": "https://github.com/luckbringer153/Playwright-Playground#readme",
   "devDependencies": {
-    "@playwright/test": "^1.58.2"
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
   }
 }
