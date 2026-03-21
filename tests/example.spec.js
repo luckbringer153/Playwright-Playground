@@ -6,7 +6,7 @@ test("my first test", async ({ page }) => {
   await page.goto("https://www.google.com/");
 
   // Expect a title "to contain" a substring.
-  await expect(page).toHaveTitle(/Playwright/);
+  await expect(page).toHaveTitle(/Google/);
 });
 
 test("get started link", async ({ page }) => {
