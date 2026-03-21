@@ -2,23 +2,17 @@
 import { test, expect } from "@playwright/test";
 
 test("Automat About page", async ({ page }) => {
-  ////////////////////////
-  // Arrange
-  ////////////////////////
+  //* Arrange
 
   // Navigate to the Automat website
   await page.goto("https://www.runautomat.com/");
 
-  ////////////////////////
-  // Act
-  ////////////////////////
+  //* Act
 
   // Navigate to the About page
   await page.getByLabel("Main").getByRole("link", { name: "About" }).click();
 
-  ////////////////////////
-  // Assert
-  ////////////////////////
+  //* Assert
 
   // Assert the page loads
   await expect(
